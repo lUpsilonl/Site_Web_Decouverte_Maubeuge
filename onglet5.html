@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Découverte de Maubeuge</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+</head>
+
+<body>
+    <div class="menu">
+        <a href="index.html" class="onglet">Organisations</a>
+        <a href="onglet2.html" class="onglet">Démarche</a>
+        <a href="onglet3.html" class="onglet">Empreinte écologique</a>
+        <a href="onglet4.html" class="onglet">Charte numérique</a>
+        <a href="onglet5.html" class="onglet actif">Découverte de Maubeuge</a>
+    </div>
+    <main>
+        <h1>Découverte de Maubeuge</h1>
+
+        <p class="decouverte-intro">
+            Ancienne place forte du Nord, nichée sur les rives de la Sambre à deux pas de la Belgique,
+            Maubeuge mêle patrimoine militaire, nature et vie locale. Voici de quoi la découvrir avant
+            d'y poser le pied.
+        </p>
+
+        <section class="decouverte-section">
+            <h2>Présentation générale</h2>
+            <div class="decouverte-grid">
+
+                <div class="d-card" style="border-left-color:#0284c7">
+                    <h3>Situation géographique</h3>
+                    <p>Maubeuge se situe dans le département du Nord, sur les rives de la Sambre, à
+                       quelques kilomètres de la frontière belge. Elle fait partie du Parc naturel
+                       régional de l'Avesnois, réputé pour ses paysages de bocage préservés.</p>
+                </div>
+
+                <div class="d-card" style="border-left-color:#f59e0b">
+                    <h3>Histoire</h3>
+                    <p>Son histoire remonte au VIIe siècle, avec la fondation d'un monastère par
+                       sainte Aldegonde. Rattachée au royaume de France en 1678, la ville est devenue
+                       une place forte stratégique, assiégée en 1914 puis reconstruite après la
+                       Seconde Guerre mondiale par l'architecte André Lurçat.</p>
+                </div>
+
+                <div class="d-card" style="border-left-color:#10b981">
+                    <h3>Patrimoine</h3>
+                    <p>Grâce à son histoire longue de plusieurs siècles, Maubeuge dispose d'un patrimoine riche. En passant par ses fortifications voulues par Louis XIV et dessinées par Vauban s'étendent sur
+                       plus de 43 hectares en plein centre-ville. Ou encore la Porte de Mons, vestige emblématique,
+                       est classée monument historique et abrite aujourd'hui l'office de tourisme.</p>
+                </div>
+
+                <div class="d-card" style="border-left-color:#8b5cf6">
+                    <h3>Nature &amp; biodiversité</h3>
+                    <p>Installé au cœur même des anciens remparts, au travers du zoo, Maubeuge accueille environ
+                       300 animaux d'une soixantaine d'espèces venues des cinq continents. C'est l'un
+                       des lieux les plus visités de la ville. Ou encore au travers de la Maison du Parc naturel régional de l'avesnois qui protège les paysages bocagers et forestiers de la région.</p>
+                </div>
+
+                <div class="d-card" style="border-left-color:#f43f5e">
+                    <h3>Événements</h3>
+                    <p>Chaque année, les Journées des Remparts en avril et les Journées européennes du
+                       patrimoine en septembre permettent de découvrir gratuitement l'histoire militaire
+                       de la ville à travers visites guidées et animations.</p>
+                </div>
+
+                <div class="d-card" style="border-left-color:#fb923c">
+                    <h3>Gastronomie</h3>
+                    <p>Maubeuge faisant partie de l'Avenois, celle ci bénéficie d'un large éventail de spécialité du Nord tel que les fromages
+                       locaux comme le Maroilles, la bière artisanale réputée dans toute la France ou encore ses plats traditionnels
+                       comme la Carbonnade Flamande ou bien le Welsh.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="decouverte-section">
+            <h2>Explorez la ville sur la carte</h2>
+            <p class="map-caption">Cliquez sur un point pour en savoir plus sur chaque lieu.</p>
+
+            <div class="map-legend">
+                <span><i style="background:#10b981"></i>Patrimoine</span>
+                <span><i style="background:#8b5cf6"></i>Nature</span>
+                <span><i style="background:#0284c7"></i>Institutions</span>
+                <span><i style="background:#f59e0b"></i>Promenade</span>
+                <span><i style="background:#f43f5e"></i>Économie</span>
+            </div>
+
+            <div class="map-wrap">
+                <div id="map"></div>
+            </div>
+        </section>
+</body>
+<footer>
+    <div class="FOOTER_O5">
+        <h1> lien des sources utilisées</h1>
+        <nav>
+            <table>
+                <a href="https://en.wikipedia.org/wiki/Maubeuge">https://en.wikipedia.org/wiki/Maubeuge</a>
+                <a href="https://www.cityzeum.com/maubeuge">https://www.cityzeum.com/maubeuge</a>
+                <a href="https://www.routard.com/fr/guide/france/nord-pas-de-calais/nord/maubeuge">https://www.routard.com/fr/guide/france/nord-pas-de-calais/nord/maubeuge</a>
+                <a href="https://www.zoodemaubeuge.fr/">https://www.zoodemaubeuge.fr/</a>
+                <a href="https://fr.wikipedia.org/wiki/Usine_Renault_de_Maubeuge">https://fr.wikipedia.org/wiki/Usine_Renault_de_Maubeuge</a>
+                <a href="https://renault-maubeuge.ggpauto.fr/">https://renault-maubeuge.ggpauto.fr/</a>
+            </table>
+        </nav>
+    </div>
+</footer>
+    </main>
+
+    <style>
+        .decouverte-intro {
+            max-width: 900px;
+            margin: 0 auto 10px;
+            text-align: center;
+            color: #475569;
+            font-size: 1.05em;
+        }
+
+        .decouverte-section {
+            max-width: 1000px;
+            margin: 40px auto;
+        }
+
+        .decouverte-section h2 {
+            color: #0f172a;
+            font-size: 1.4em;
+            font-weight: 800;
+            margin-bottom: 18px;
+            border-left: 6px solid #0ea5e9;
+            padding-left: 14px;
+        }
+
+        .decouverte-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .d-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-left: 6px solid #0284c7;
+            padding: 22px 24px;
+            border-radius: 14px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+        }
+
+        .d-icon {
+            font-size: 1.6em;
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        .d-card h3 {
+            margin: 0 0 8px;
+            color: #0f172a;
+            font-size: 1.1em;
+        }
+
+        .d-card p {
+            margin: 0;
+            color: #475569;
+            font-size: 0.96em;
+            line-height: 1.55;
+        }
+
+        .map-caption {
+            color: #64748b;
+            margin: -6px 0 14px;
+            font-size: 0.95em;
+        }
+
+        .map-legend {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-bottom: 14px;
+            font-size: 0.9em;
+            color: #334155;
+        }
+
+        .map-legend span {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .map-legend i {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        .map-wrap {
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+        }
+
+        #map {
+            width: 100%;
+            height: 460px;
+        }
+
+        .leaflet-popup-content h4 {
+            margin: 0 0 6px;
+            color: #0f172a;
+        }
+
+        .leaflet-popup-content p {
+            margin: 0;
+            color: #475569;
+            font-size: 0.92em;
+        }
+
+        .leaflet-popup-content img {
+            width: 100%;
+            max-width: 160px;
+            border-radius: 8px;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        @media (max-width: 700px) {
+            .decouverte-grid {
+                grid-template-columns: 1fr;
+            }
+            #map {
+                height: 360px;
+            }
+        }
+    </style>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+    <script>
+        const map = L.map('map').setView([50.2778, 3.9710], 14);
+
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+            maxZoom: 19
+        }).addTo(map);
+
+        const lieux = [
+            {
+                nom: "Porte de Mons",
+                lat: 50.280196, lng: 3.973962,
+                desc: "Vestige classé monument historique, aujourd'hui office de tourisme. Un bon point de départ pour explorer les fortifications.",
+                couleur: "#10b981"
+            },
+            {
+                nom: "Remparts de Maubeuge",
+                lat: 50.281066, lng: 3.976828,
+                desc: "Promenade sur les anciens bastions et fossés, au fil de l'histoire militaire de la ville.",
+                couleur: "#f59e0b"
+            },
+            {
+                nom: "Zoo de Maubeuge",
+                lat: 50.279339, lng: 3.967942,
+                desc: "Environ 300 animaux de 60 espèces, installés au cœur même des anciens remparts.",
+                couleur: "#8b5cf6",
+                img: "onglet1_fichiers/Zoo_de_maubeuge.jpeg"
+            },
+            {
+                nom: "Hôtel de Ville",
+                lat: 50.280254, lng: 3.967029,
+                desc: "Centre administratif de la commune, en plein cœur historique de la ville.",
+                couleur: "#0284c7"
+            },
+            {
+                nom: "Renault MCA",
+                lat: 50.271554, lng: 3.907893,
+                desc: "Usine de fabrication de véhicules utilitaires, implantée à la limite de Maubeuge et Feignies.",
+                couleur: "#f43f5e",
+                img: "onglet1_fichiers/Renault.jpg"
+            }
+        ];
+
+        lieux.forEach(lieu => {
+            const marker = L.circleMarker([lieu.lat, lieu.lng], {
+                radius: 11,
+                fillColor: lieu.couleur,
+                color: "#ffffff",
+                weight: 2,
+                fillOpacity: 0.95
+            }).addTo(map);
+
+            let contenu = "";
+            if (lieu.img) {
+                contenu += `<img src="${lieu.img}" alt="${lieu.nom}">`;
+            }
+            contenu += `<h4>${lieu.nom}</h4><p>${lieu.desc}</p>`;
+
+            marker.bindPopup(contenu);
+        });
+    </script>
+</html>

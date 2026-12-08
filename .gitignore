@@ -1,0 +1,13 @@
+# Fichiers temporaires et corbeille Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# Fichiers de sauvegarde d'éditeurs de texte (Vim, Nano, etc.)
+*.swp
+*.swo
+*.bak
+
+# Dossier de configuration d'éditeur courant (ex: VS Code)
+.vscode/

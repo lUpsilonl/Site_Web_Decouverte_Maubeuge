@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Démarche</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="menu">
+        <a href="index.html" class="onglet">Organisations</a>
+        <a href="onglet2.html" class="onglet actif">Démarche</a>
+        <a href="onglet3.html" class="onglet">Empreinte écologique</a>
+        <a href="onglet4.html" class="onglet">Charte numérique</a>
+        <a href="onglet5.html" class="onglet">Découverte de Maubeuge</a>
+    </div>
+    <main>
+        <h1>Démarche</h1>
+
+        <section class="demarche-section">
+            <h2>Brainstorming initial</h2>
+            <div class="demarche-grid">
+
+                <div class="d-card" style="border-left-color:#0284c7">
+                    <h3>Idées</h3>
+                    <ul>
+                        <li>Photos de la ville et des entreprises</li>
+                        <li>Liens vers les deux entreprises (Google Maps et site/accès de l'entreprise)</li>
+                    </ul>
+                </div>
+
+                <div class="d-card" style="border-left-color:#10b981">
+                    <h3>Structure</h3>
+                    <ul>
+                        <li>Barre latérale pour naviguer entre les onglets</li>
+                        <li>Onglet 1 : Organisations</li>
+                        <li>Onglet 2 : Démarche</li>
+                        <li>Onglet 3 : Empreinte écologique</li>
+                        <li>Onglet 4 : Charte numérique</li>
+                        <li>Onglet 5 : Découverte de Maubeuge</li>
+                        <li>Fin : sources</li>
+                    </ul>
+                </div>
+
+                <div class="d-card" style="border-left-color:#8b5cf6">
+                    <h3>Design</h3>
+                    <ul>
+                        <li>Palette de couleurs : bleu et vert sur fond clair, sidebar sombre</li>
+                        <li>Style : moderne</li>
+                        <li>Responsive : mobile / tablette / PC</li>
+                    </ul>
+                </div>
+
+                <div class="d-card" style="border-left-color:#f59e0b">
+                    <h3>Objectifs</h3>
+                    <ul>
+                        <li>Faire découvrir Maubeuge sous 4 angles : culturel, économique, écologique, numérique</li>
+                        <li>Informer et donner envie de visiter</li>
+                        <li>Respecter une démarche éco-responsable dans la conception (poids des pages, hébergement, etc.)</li>
+                    </ul>
+                </div>
+
+                <div class="d-card d-card-wide" style="border-left-color:#f43f5e">
+                    <h3>Public cible</h3>
+                    <ul>
+                        <li>Nouveaux arrivants / étudiants</li>
+                        <li>Touristes / visiteurs de passage</li>
+                        <li>Habitants de Maubeuge</li>
+                        <li>Investisseurs</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="demarche-section">
+            <h2>Nuage de mots du brainstorming</h2>
+            <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700;800&display=swap" rel="stylesheet">
+
+            <div id="wooclap-container">
+            <div class="wooclap-header">
+                <div class="live-badge"><span class="dot"></span> En direct</div>
+                <div class="input-group">
+                <input type="text" id="word-input" placeholder="Entrez un mot ou une idée..." maxlength="35" />
+                <button id="add-word-btn">Envoyer</button>
+                </div>
+            </div>
+
+            <div id="cloud-board"></div>
+            </div>
+        </section>
+
+        <style>
+        .demarche-section {
+            max-width: 1000px;
+            margin: 40px auto;
+        }
+
+        .demarche-section h2 {
+            color: #0f172a;
+            font-size: 1.4em;
+            font-weight: 800;
+            margin-bottom: 18px;
+            border-left: 6px solid #0ea5e9;
+            padding-left: 14px;
+        }
+
+        .demarche-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .d-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-left: 6px solid #0284c7;
+            padding: 22px 24px;
+            border-radius: 14px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+        }
+
+        .d-card-wide {
+            grid-column: 1 / -1;
+        }
+
+        .d-icon {
+            font-size: 1.6em;
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        .d-card h3 {
+            margin: 0 0 10px;
+            color: #0f172a;
+            font-size: 1.1em;
+        }
+
+        .d-card ul {
+            margin: 0;
+            padding-left: 20px;
+            color: #475569;
+            font-size: 0.96em;
+            line-height: 1.6;
+        }
+
+        .d-card li {
+            margin-bottom: 6px;
+        }
+
+        @media (max-width: 700px) {
+            .demarche-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        #wooclap-container {
+            font-family: 'Poppins', sans-serif;
+            background-color: #0f172a;
+            border-radius: 16px;
+            padding: 30px;
+            color: #ffffff;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            margin: 20px 0;
+        }
+
+        .wooclap-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .live-badge {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(239, 68, 68, 0.2);
+            color: #ef4444;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .live-badge .dot {
+            width: 8px;
+            height: 8px;
+            background-color: #ef4444;
+            border-radius: 50%;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.4; transform: scale(1.2); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+
+        .input-group {
+            display: flex;
+            gap: 10px;
+            flex: 1;
+            max-width: 450px;
+        }
+
+        .input-group input {
+            flex: 1;
+            padding: 12px 18px;
+            border-radius: 10px;
+            border: 1px solid #334155;
+            background-color: #1e293b;
+            color: #fff;
+            font-size: 15px;
+            font-family: inherit;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        .input-group input:focus {
+            border-color: #38bdf8;
+        }
+
+        .input-group button {
+            background: linear-gradient(135deg, #38bdf8, #818cf8);
+            color: #fff;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 10px;
+            font-weight: 700;
+            font-size: 15px;
+            cursor: pointer;
+            font-family: inherit;
+            transition: transform 0.1s, opacity 0.2s;
+        }
+
+        .input-group button:hover {
+            opacity: 0.9;
+        }
+
+        .input-group button:active {
+            transform: scale(0.97);
+        }
+
+        #cloud-board {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            align-content: center;
+            gap: 12px 24px;
+            min-height: 420px;
+            padding: 20px;
+            background-color: #1e293b;
+            border-radius: 12px;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .word-tag {
+            cursor: pointer;
+            user-select: none;
+            line-height: 1.1;
+            font-weight: 800;
+            display: inline-block;
+            transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+            animation: popIn 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+            white-space: nowrap;
+        }
+
+        .word-tag:hover {
+            transform: scale(1.15) !important;
+            filter: brightness(1.2);
+        }
+
+        @keyframes popIn {
+            0% { opacity: 0; transform: scale(0.3); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+        </style>
+
+    <script>
+    const wooclapColors = [
+        '#38bdf8', '#818cf8', '#c084fc', '#f472b6',
+        '#fb7185', '#34d399', '#facc15', '#fb923c'
+    ];
+
+    const initialData = [
+        { text: "Maubeuge", count: 12 },
+        { text: "Entreprise", count: 7},
+        { text: "Touristes", count: 5 },
+        { text: "Étudiants", count: 5 },
+        { text: "Nouveaux arrivants", count: 4 },
+        { text: "Investisseurs", count: 3 },
+        { text: "Barre latérale", count: 6 },
+        { text: "Organisation", count: 3 },
+        { text: "Démarche", count: 3 },
+        { text: "Empreinte écologique", count: 7 },
+        { text: "Charte numérique", count: 6 },
+        { text: "Découverte", count: 5 },
+        { text: "Photos ville & entreprises", count: 7 },
+        { text: "Liens Google Maps", count: 4 },
+        { text: "Responsive Mobile/PC", count: 7 },
+        { text: "Éco-responsable", count: 8 },
+        { text: "Footer", count: 2 }
+    ];
+
+    const wordsMap = {};
+
+    initialData.forEach((item, index) => {
+        wordsMap[item.text.toLowerCase()] = {
+        text: item.text,
+        count: item.count,
+        color: wooclapColors[index % wooclapColors.length]
+        };
+    });
+
+    const wordInput = document.getElementById('word-input');
+    const addBtn = document.getElementById('add-word-btn');
+    const cloudBoard = document.getElementById('cloud-board');
+
+    addBtn.addEventListener('click', addWord);
+    wordInput.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter') addWord();
+    });
+
+    function addWord() {
+        const rawWord = wordInput.value.trim();
+        if (!rawWord) return;
+
+        const key = rawWord.toLowerCase();
+
+        if (wordsMap[key]) {
+        wordsMap[key].count += 1;
+        } else {
+        wordsMap[key] = {
+            text: rawWord,
+            count: 1,
+            color: wooclapColors[Math.floor(Math.random() * wooclapColors.length)]
+        };
+        }
+
+        wordInput.value = '';
+        renderCloud();
+    }
+
+    function renderCloud() {
+        cloudBoard.innerHTML = '';
+
+        const items = Object.values(wordsMap);
+        if (items.length === 0) return;
+
+        items.sort((a, b) => b.count - a.count);
+
+        const centeredItems = [];
+        items.forEach((item, index) => {
+        if (index % 2 === 0) {
+            centeredItems.push(item);
+        } else {
+            centeredItems.unshift(item);
+        }
+        });
+
+        const maxCount = items[0].count;
+
+        centeredItems.forEach(item => {
+        const span = document.createElement('span');
+        span.className = 'word-tag';
+        span.textContent = item.text;
+        span.style.color = item.color;
+
+        const minSize = 16;
+        const maxSize = 64;
+        const fontSize = minSize + (item.count / maxCount) * (maxSize - minSize);
+        span.style.fontSize = `${fontSize}px`;
+
+        span.title = "Cliquer pour retirer une occurrence";
+        span.addEventListener('click', () => {
+            item.count -= 1;
+            if (item.count <= 0) {
+            delete wordsMap[item.text.toLowerCase()];
+            }
+            renderCloud();
+        });
+
+        cloudBoard.appendChild(span);
+        });
+    }
+
+    renderCloud();
+    </script>
+    </main>
+</body>
+</html>
